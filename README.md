@@ -6,7 +6,7 @@
 <p align="center"> Art by disxcoartz on Twitter !!!
 
 <div align="center">
-<details> <summary> byi </summary>
+<details> <summary><ins>Byi</ins></summary>
 <sub>
 I am a sensitive person so please be careful with harsh or rude jokes and words ^-^ !! <br> Cxh always or selective at times if i am in a bad mood !! <br> please do not harsh me and my friends or close ones i love thank you !!! <br> this is mainly for ponytown <br> check my other socials for more info !!!!
 
