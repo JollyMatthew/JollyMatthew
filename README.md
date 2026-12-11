@@ -4,4 +4,16 @@
 <p align="center"><img src="https://github.com/JollyMatthew/JollyMatthew/blob/2259f620daf77c74719ca69cdc45e056b339fb53/%40disxcoartz%20on%20X.png" width="500">
 <p align="center"> Me and my darling core trust!!!! ^w^
 <p align="center"> Art by disxcoartz on Twitter !!!
+
+<div align="center">
+<details> <summary> byi </summary>
+<sub>
+I am a sensitive person so please be careful with harsh or rude jokes and words ^-^ !! <br> Cxh always or selective at times if i am in a bad mood !! <br> please do not harsh me and my friends or close ones i love thank you !!! <br> this is mainly for ponytown <br> check my other socials for more info !!!!
+
+</sub>
+</details> </div>
+
+
 <p align="center"=><a href="https://jollytthew.straw.page">straw</a> <p align="center"><a href="https://jollymatthew.atabook.org">Ata</a> <p align="center"><a href="https://en.pronouns.page/@JollyMatthew">Pronouns.page</a>
+
+
