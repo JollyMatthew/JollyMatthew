@@ -8,7 +8,7 @@
 <div align="center">
 <details> <summary><ins>Byi</ins></summary>
 <sub>
-I am a sensitive person so please be careful with harsh or rude jokes and words ^-^ !! <br> Cxh always or selective at times if i am in a bad mood !! <br> please do not harsh me and my friends or close ones i love thank you!!! <br> do not copy or screenshot any of my ponies!! <br> Dniuf/p or dni if bad mood!! <br> Dni with me at all if we have been on thin ice with each other before!! <br> this is mainly for ponytown <br> check my other socials for more info !!!!
+I am a sensitive person so please be careful with harsh or rude jokes and words ^-^ !! <br> Cxh always or selective at times if i am in a bad mood !! <br> please do not harsh me and my friends or close ones i love thank you!!! <br> do not copy or screenshot any of my ponies!! <br> Dniuf/p or dni if bad mood!! <br> Dni with me at all if we have been on thin ice with each other before!! <br> Please do not flirt with me either as i am in a happy relationship with my boyfriend <333 <br> this is mainly for ponytown <br> check my other socials for more info !!!!
 
 </sub>
 </details> </div>
