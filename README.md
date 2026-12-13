@@ -1,7 +1,10 @@
 ## This is an work in progress it will be worked on sooner or later when i get motivation !! ^_^
+<p align="center"><a src="
+
+
 <p align="center"><a href="https://hits.sh/github.com/JollyMatthew/"><img alt="Hits" src="https://hits.sh/github.com/JollyMatthew.svg?label=Fossillings%20!!!&color=f4bd5b&labelColor=bf6011"/></a>
   
-<p align="center"><img src="https://github.com/JollyMatthew/JollyMatthew/blob/2259f620daf77c74719ca69cdc45e056b339fb53/%40disxcoartz%20on%20X.png" width="500">
+<p align="right"><img src="https://github.com/JollyMatthew/JollyMatthew/blob/21e6d070868e3021321bad4e50ca5338d6e90d99/ME!!!%20MEE!!!%20%5E_%5E.png" width="400">
 <p align="center"> Me and my darling core trust!!!! ^w^
 <p align="center"> Art by disxcoartz on Twitter !!!
 
