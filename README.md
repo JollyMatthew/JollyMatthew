@@ -1,5 +1,5 @@
 ## This is an work in progress it will be worked on sooner or later when i get motivation !! ^_^
-<p align="center"><img src="https://github.com/JollyMatthew/JollyMatthew/blob/99be1725dbb7867e9bb412669e067923fcb0d639/Orange2%20divider.png"
+
 
 
 <p align="center"><a href="https://hits.sh/github.com/JollyMatthew/"><img alt="Hits" src="https://hits.sh/github.com/JollyMatthew.svg?label=Fossillings%20!!!&color=f4bd5b&labelColor=bf6011"/></a>
