@@ -16,6 +16,10 @@
 </p>
 
 <p align="left"=>
+<img src="
+
+
+<p align="left"=>
 <sub> <a href="https://jollytthew.straw.page">straw</a> ∙ <a href="https://jollymatthew.atabook.org">Ata</a> ∙ <a href="https://en.pronouns.page/@JollyMatthew">Pronouns.page</a>
 
 <p align="right"><img src="https://github.com/JollyMatthew/JollyMatthew/blob/21e6d070868e3021321bad4e50ca5338d6e90d99/ME!!!%20MEE!!!%20%5E_%5E.png" width="450">
