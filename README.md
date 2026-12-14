@@ -40,3 +40,5 @@ I am a sensitive person so please be careful with harsh or rude jokes and words 
 </details> </div>
 
 
+<p align="center">
+<ins>Reminder that this is still in progress !!! ^-^<ins>
