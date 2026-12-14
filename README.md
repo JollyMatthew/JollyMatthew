@@ -11,7 +11,7 @@
 
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=22&duration=3200&pause=1000&color=DC560D&center=true&width=435&lines=Take+a+gamble+that+love+exists;And+do+a+loving+act." alt="Typing SVG" /></a>
 </p>
 
@@ -19,16 +19,13 @@
 </p>
 
 
-<p align="left"=>
+<p align="center"=>
 <img src="https://github.com/JollyMatthew/JollyMatthew/blob/b2de4acbda1879a025080b955f043523a31e31fd/1092545190877019746.png" width="260"
 
   </p>
 
-<p align="left"=>
+<p align="center"=>
 <sub> <a href="https://jollytthew.straw.page">straw</a> ∙ <a href="https://jollymatthew.atabook.org">Ata</a> ∙ <a href="https://en.pronouns.page/@JollyMatthew">Pronouns.page</a>
-
-<p align="right"><img src="https://github.com/JollyMatthew/JollyMatthew/blob/21e6d070868e3021321bad4e50ca5338d6e90d99/ME!!!%20MEE!!!%20%5E_%5E.png" width="450">
-
 
 
 
